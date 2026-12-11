@@ -12,7 +12,7 @@ jobs:
       - name: Build
         run: |
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
-          unzip -o FM1Recorder.zip
+          unzip -o FM1Recorder*.zip
           cd FM1Recorder
           chmod +x gradlew
           ./gradlew assembleRelease --no-daemon
